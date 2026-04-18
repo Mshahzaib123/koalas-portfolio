@@ -1,0 +1,669 @@
+.mode{
+    background-color: $secondary-color2;
+    transition: .3s;
+}
+.mode .moon{
+    display: none;
+}
+.mode .sun{
+    display: block !important;
+}
+.mode .footer .logo-otr .logo,
+.mode .hero .img,
+.mode .create-join .img,
+.mode .header .logo-otr .logo{
+    display: none;
+}
+.mode .footer .logo-otr .logo-dark,
+.mode .hero .img-dark,
+.mode .create-join .img-dark,
+.mode .header .logo-otr .logo-dark{
+    display: block !important;
+}
+.mode .header .menu-main .menu-ul .menu-li .menu-a{
+    color: $White-color;
+}
+.mode .about .box-otr,
+.mode .header .action-otr .dark-icon-otr{
+    background-color: $White-opacity;
+}
+.mode p{
+    color: $White-opacity2 !important;
+}
+.mode h1,
+.mode h2,
+.mode h3,
+.mode .heading-h4{
+    color: $White-color !important;
+}
+.mode .btn-create{
+    background: $Primary-gradient;
+    color: $secondary-color1;
+    &:hover{
+        background: $secondary-gradient;
+        color: $White-color;
+    }
+}
+.mode .btn-join{
+    background: transparent;
+    border: 1px solid $Primary-color1;
+    color: $White-color;
+    transition: .3s;
+    &:hover{
+        background: $Primary-gradient;
+        color: $secondary-color1;
+    }
+}
+.mode .how-to-play,
+.mode .about{
+    background-color: transparent;
+}
+.mode .about .container .wrapper{
+    &::after{
+        content: '';
+        position: absolute;
+        background-color: $secondary-color1;
+    }
+}
+.mode .create-join{
+    background-color: $secondary-color1;
+    background-image: url(/assets/img/bg-light-dark-large.png);
+    background-position: center;
+    background-size: cover;
+    .join-room{
+        position: relative;
+        z-index: 2;
+    }
+    .create-room{
+        position: relative;
+        z-index: 2;
+    }
+}
+.mode .copy-right,
+.mode .how-to-play .col-box-inr{
+    background-color: $secondary-color1;
+}
+.mode .how-to-play .step{
+    color: $White-opacity !important;
+}
+
+
+
+
+
+
+/*====================================
+        Navbar Start Here
+====================================*/
+
+.header{
+    overflow: hidden;
+    padding: 28px 0;
+    .container{
+        .wrapper{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+    }
+}
+.header{
+    .logo-otr{
+        .logo{
+
+        }
+        .logo-dark{
+            display: none;
+        }
+    }
+}
+.header{
+    .menu-main{
+        .menu-ul{
+            display: flex;
+            align-items: center;
+            .menu-li{
+                position: relative;
+                &:not(:last-child){
+                    margin-right: 40px;
+                }
+                &:hover{
+                    .menu-a{
+                        color: $Primary-color1;
+                    }
+                    .circle-hover{
+                        background-color: $Primary-color1;
+                    }
+                }
+                .menu-a{
+                    color: $secondary-color1;
+                    transition: .3s;
+                }
+                .circle-hover{
+                    position: absolute;
+                    width: 16px;
+                    height: 16px;
+                    border-radius: 100%;
+                    background-color: transparent;
+                    left: 50%;
+                    top: -46px;
+                    transform: translateX(-50%);
+                    transition: .3s;
+                }
+            }
+        }
+    }
+}
+.header{
+    .action-otr{
+        display: flex;
+        align-items: center;
+        .action{
+            display: flex;
+            margin-right: 24px;
+            .wallet-btn{
+
+            }
+        }
+        .dark-icon-otr{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            width: 52px;
+            height: 52px;
+            border-radius: 100%;
+            background-color: $secondary-opacity;
+            .moon{
+                font-size: 24px;
+                color: $secondary-color2;
+            }
+            .sun{
+                display: none;
+                font-size: 24px;
+                color: $White-color;
+            }
+        }
+    }
+}
+
+/*====================================
+        Navbar Start Here
+====================================*/
+
+/*====================================
+        Hero Section Start Here
+====================================*/
+
+.hero{
+    position: relative;
+    padding: 100px 0 500px 0;
+    .container{
+        .row-custom{
+            position: relative;
+            align-items: center;
+            z-index: 2;
+            .col-content-otr{
+
+            }
+        }
+    }
+}
+.hero{
+    .col-content-inr{
+        padding-right: 100px;
+        .heading{
+            color: $secondary-color1;
+        }
+        .desc{
+            color: $secondary-color1;
+            margin: 24px 0 40px 0;
+        }
+        .action-otr{
+            display: flex;
+            align-items: center;
+            .action{
+                display: flex;
+                &:not(:last-child){
+                    margin-right: 24px;
+                }
+            }
+        }
+    }
+}
+.hero{
+    .col-img-otr{
+        .col-img-inr{
+            .img{
+                width: 100%;
+            }
+            .img-dark{
+                display: none;
+                width: 100%;
+            }
+        }
+    }
+}
+.hero{
+    .bg-img{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        bottom: 0;
+        left: 0;
+    }
+}
+
+/*====================================
+        Hero Section Start Here
+====================================*/
+
+/*====================================
+        About Section Start Here
+====================================*/
+
+.about{
+    background-color: $White-color;
+    padding: 128px 0;
+    .container{
+        .wrapper{
+            position: relative;
+            padding: 72px 72px 0 72px;
+            &::after{
+                content: '';
+                position: absolute;
+                width: 100%;
+                left: 0;
+                top: 0;
+                height: calc(100% - 60px);
+                background-color: $Primary-color2;
+                border-radius: 24px;
+            }
+        }
+    }
+}
+.about{
+    .heading{
+        position: relative;
+        z-index: 1;
+        text-align: center;
+        color: $secondary-color1;
+        margin-bottom: 24px;          
+    }
+    .row-custom{
+        position: relative;
+        z-index: 1;
+        .col-content-otr{
+
+        }
+    }
+}
+.about{
+    .col-content-inr{
+        .desc{
+            color: $secondary-color1;
+            margin-bottom: 72px;
+        }
+    }
+}
+.about{
+    .box-otr{
+        display: flex;
+        align-items: center;
+        background-color: $secondary-opacity;
+        padding: 24px;
+        border-radius: 24px;
+        backdrop-filter: blur(30px);
+        .icon-otr{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 72px;
+            height: 72px;
+            background-color: $Primary-color1;
+            border-radius: 16px;
+            .icon{
+                width: 50px;
+            }
+        }
+        .heading{
+            color: $secondary-color1;
+            margin: 0 0 0 24px;
+        }
+    }
+}
+
+/*====================================
+        About Section Start Here
+====================================*/
+
+/*====================================
+    Create/Join Section Start Here
+====================================*/
+
+.create-join{
+    padding: 128px 0;
+    .container{
+
+    }
+}
+.create-join{
+    .join-room{
+        align-items: center;
+        margin-top: 72px;
+        .col-content-otr{
+            .col-content-inr{
+                .heading{
+                    color: $secondary-color1;
+                }
+                .decs{
+                    color: $secondary-color1;
+                    margin: 24px 0 36px 0;
+                }
+                .action{
+                    display: flex;
+                }
+            }
+        }
+    }
+}
+.create-join{
+    .join-room{
+        .col-img-otr{
+            .col-img-inr{
+                padding-left: 120px;
+                .img{
+                    width: 100%;
+                }
+                .img-dark{
+                    display: none;
+                    width: 100%;
+                }
+            }
+        }
+    }
+}
+.create-join{
+    .create-room{
+        align-items: center;
+        .col-img-otr{
+            .col-img-inr{
+                padding-right: 120px;
+                .img{
+                    width: 100%;
+                }
+                .img-dark{
+                    display: none;
+                    width: 100%;
+                }
+            }
+        }
+    }
+}
+.create-join{
+    .create-room{
+        .col-content-otr{
+            .col-content-inr{
+                .heading{
+                    color: $secondary-color1;
+                }
+                .decs{
+                    color: $secondary-color1;
+                    margin: 24px 0 36px 0;
+                }
+                .action{
+                    display: flex;
+                }
+            }
+        }
+    }
+}
+
+/*====================================
+    Create/Joi Section Start Here
+====================================*/
+
+/*====================================
+    How to Play Section Start Here
+====================================*/
+
+.how-to-play{
+    background-color: $White-color;
+    padding: 128px 0;
+    .container{
+
+    }
+}
+.how-to-play{
+    .wrapper{
+        text-align: center;
+        margin-bottom: 80px;
+        .heading{
+            color: $secondary-color1;
+        }
+        .desc{
+            color: $secondary-color1;
+            margin-top: 24px;
+        }
+    }
+}
+.how-to-play{
+    .row-custom{
+        .col-box-otr{
+
+        }
+    }
+}
+.how-to-play{
+    .col-box-inr{
+        background-color: $Primary-color2;
+        border-radius: 24px;
+        padding: 36px 36px 32px 36px;
+        .icon-main{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+    }
+}
+.how-to-play{
+    .icon-otr{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 72px;
+        height: 72px;
+        border-radius: 16px;
+        background-color: $Primary-color1;
+        .icon{
+            width: 50px;
+        }
+    }
+    .step{
+        color: $secondary-opacity;
+    }
+}
+.how-to-play{
+    .box-heading{
+        color: $secondary-color1;
+        margin: 24px 0 14px 0;
+    }
+    .box-desc{
+        color: $secondary-color1;
+    }
+}
+
+/*====================================
+   How to Play Section Start Here
+====================================*/
+
+/*====================================
+  call to action Section Start Here
+====================================*/
+
+.cta{
+    position: relative;
+    padding: 128px 0 500px 0;
+    .container{
+        
+    }
+}
+.cta{
+    .row-custom{
+        position: relative;
+        justify-content: center;
+        z-index: 2;
+        .koala-img1{
+            position: absolute;
+            left: 0;
+            top: 45%;
+            width: 200px;
+            transform: rotate(-10deg);
+        }
+        .col-content-otr{
+
+        }
+        .koala-img2{
+            position: absolute;
+            right: 0;
+            top: 45%;
+            width: 200px;
+            transform: rotate(10deg);
+        }
+    }
+}
+.cta{
+    .col-content-inr{
+        text-align: center;
+        .heading{
+            color: $secondary-color1;
+        }
+        .desc{
+            color: $secondary-color1;
+            margin: 24px 0 36px 0;
+        }
+        .action-otr{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    }
+}
+.cta{
+    .action{
+        &:not(:last-child){
+            margin-right: 24px;
+        }
+    }
+}
+.cta{
+    .cta-img{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        bottom: 0;
+        left: 0;
+    }
+}
+
+/*====================================
+  call to action Section Start Here
+====================================*/
+
+/*====================================
+    footer Section Start Here
+====================================*/
+
+.footer{
+    padding: 128px 0;
+    .container{
+        .row-custom{
+
+        }
+    }
+}
+.footer{
+    .col-logo-otr{
+        .col-logo-inr{
+
+        }
+    }
+}
+.footer{
+    .logo-otr{
+        .logo{
+
+        }
+        .logo-dark{
+            display: none;
+        }
+    }
+    .icon-main{
+        margin-top: 24px;
+        .icon-ul{
+            display: flex;
+            align-items: center;
+            .icon-li{
+                &:not(:last-child){
+                    margin-right: 16px;
+                }
+                .icon-a{
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 52px;
+                    height: 52px;
+                    border-radius: 100%;
+                    background-color: $Primary-color1;
+                }
+            }
+        }
+    }
+}
+.footer{
+    .col-menu-otr{
+        .col-menu-inr{
+
+        }
+    }
+}
+.footer{
+    .menu-ul{
+        .menu-li{
+            &:not(:last-child){
+                margin-bottom: 12px;
+            }
+        }
+    }
+}
+.footer{
+    .menu-a{
+        color: $secondary-color1;
+        transition: .3s;
+        &:hover{
+            color: $Primary-color1;
+        }
+    }
+}
+.copy-right{
+    background-color: $White-color;
+    padding: 16px 0;
+    .container{
+        .wrapper{
+            text-align: center;
+        }
+    }
+}
+.copy-right{
+    .cp-right{
+        color: $secondary-color1;
+        .linkk{
+            display: inline;
+            color: $Primary-color1;
+        }
+    }
+}
+
+/*====================================
+    footer Section Start Here
+====================================*/
